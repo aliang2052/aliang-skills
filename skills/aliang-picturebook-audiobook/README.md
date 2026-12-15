@@ -20,6 +20,14 @@ AI 写故事 → 分段 → 多音色配音(TTS) → 统一画风文生图 → �
 
 特点：旁白固定音色 + 角色轮流配音、7 种画风预设、用 emotion 控制语气。
 
+## 在线试跑
+
+不想先装 `bailian-cli` 和配置 `DASHSCOPE_API_KEY`，可以先在浏览器输入故事主题试跑一版成片效果：
+
+[![在线试跑儿童有声绘本制作](https://socialistic.ai/api/embed/aliang-picturebook-audiobook-04b186?lang=zh)](https://socialistic.ai/zh/skill/aliang-picturebook-audiobook-04b186?utm_source=github&utm_medium=readme&utm_campaign=20261204-kids-story-video-tools&utm_content=badge)
+
+也可以直接[在线试跑儿童有声绘本制作](https://socialistic.ai/zh/skill/aliang-picturebook-audiobook-04b186?utm_source=github&utm_medium=readme&utm_campaign=20261204-kids-story-video-tools&utm_content=hyperlink)，确认画风与多音色效果后再按下面步骤做本地批量生产。
+
 ## 如何安装
 
 需先安装百炼 CLI（见[仓库根 README](../../README.md#-前置依赖安装百炼-cli)）。导出 mp4 / 合并音频还需 `ffmpeg`（仅要网页版则不需要）。然后：
